@@ -1,0 +1,29 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to FOGIS",
+        "description": "Enter your FOGIS (svenskfotboll.se) account credentials.",
+        "data": {
+          "username": "Username",
+          "password": "Password"
+        }
+      },
+      "team": {
+        "title": "Select your team",
+        "description": "Choose the team you want to track.",
+        "data": {
+          "team_id": "Team"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Unable to reach FOGIS. Check your internet connection.",
+      "invalid_auth": "Invalid username or password.",
+      "unknown": "Unexpected error. Check the Home Assistant logs."
+    },
+    "abort": {
+      "already_configured": "This FOGIS account is already configured."
+    }
+  }
+}

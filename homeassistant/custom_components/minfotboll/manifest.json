@@ -1,0 +1,10 @@
+{
+  "domain": "minfotboll",
+  "name": "MinFotboll",
+  "version": "1.0.0",
+  "codeowners": [],
+  "config_flow": true,
+  "documentation": "https://github.com/Hacking-Robots-and-Beer/minfotboll-skill",
+  "iot_class": "cloud_polling",
+  "requirements": ["beautifulsoup4>=4.12.0"]
+}
